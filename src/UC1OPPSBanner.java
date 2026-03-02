@@ -1,13 +1,5 @@
-public class 00PSBannerApp
-
-{
-
-{
-
-Run | Debug
-
-public static void main (String[] args) System.out.println(x: "00PS");
-
-}
-
+public class UC1OPPSBanner {
+     public static void main (String[] args){
+      System.out.println("00PS");
+     }
 }
