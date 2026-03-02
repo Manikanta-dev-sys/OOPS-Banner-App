@@ -1,8 +1,7 @@
 public class UC5OOPSBanner {
     public static void main(String[] args) {
 
-    String[] lines = {
-                String[] lines = {
+        String[] lines = {
 
             String.join("   ", " ***** ", " ***** ", " ***** ", " ***** "),
             String.join("   ", "*     *", "*     *", "*     *", "*      "),
@@ -12,11 +11,10 @@ public class UC5OOPSBanner {
             String.join("   ", "*     *", "*     *", "*      ", "      *"),
             String.join("   ", " ***** ", " ***** ", "*      ", " ***** ")
 
-    };
+        };
 
-    for (String line : lines) {
-
+        for (String line : lines) {
+            System.out.println(line);
+        }
     }
-}
-
 }
